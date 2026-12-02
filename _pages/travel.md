@@ -24,6 +24,9 @@ I have been lucky to have the opportunity to attend conferences in so many amazi
 </ul>
 
 **2027**
+<ul>
+<li><a style="font-weight:bold" href="https://jovenesrsme27.unizar.es/">VIII Congreso de Jóvenes Investigadores de la RSME</a>, Universidad de Zaragoza, 18th - 22th of January 2027.</li>
+</ul>
 
 **Past conferences:**
 

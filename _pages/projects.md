@@ -11,16 +11,13 @@ horizontal: false
 
 <!--
 npx prettier . --write
-
-
+-->
 
 These are my upcoming talks:
 
 <ul>
-<li> <a style= "font-style:italic;">Generalised Kummer surfaces of Jacobians of genus two curves,
-</a> as part of the conference <a href="https://icerm.brown.edu/program/semester_program_workshop/sp-f26-opener">Arithmetic, Geometry and Computations on K3 surfaces</a> at ICERM, September 15, 2026.</li>
+<li> <a style= "font-style:italic;"><a href="https://jovenesrsme27.unizar.es/sesiones-paralelas/">Brauer-Manin obstructions on generalised Kummer surfaces</a> at the VIII Congreso de Jóvenes Investigadores de la RSME, Universidad de Zaragoza, 22nd of January 2027.</li>
 </ul>
--->
 
 These are some of my past talks. And <a href="https://alvarogohe.github.io/blog/2024/pictures_talks/">here</a> are some pictures that my friends took of me while I was giving these talks.
 
