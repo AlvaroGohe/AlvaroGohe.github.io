@@ -16,7 +16,7 @@ npx prettier . --write
 These are my upcoming talks:
 
 <ul>
-<li> <a style= "font-style:italic;"><a href="https://jovenesrsme27.unizar.es/sesiones-paralelas/">Brauer-Manin obstructions on generalised Kummer surfaces</a> at the VIII Congreso de Jóvenes Investigadores de la RSME, Universidad de Zaragoza, 22nd of January 2027.</li>
+<li><a href="https://jovenesrsme27.unizar.es/sesiones-paralelas/" style="font-style:italic;">Brauer-Manin obstructions on generalised Kummer surfaces</a> at the VIII Congreso de Jóvenes Investigadores de la RSME, Universidad de Zaragoza, 22nd of January 2027.</li>
 </ul>
 
 These are some of my past talks. And <a href="https://alvarogohe.github.io/blog/2024/pictures_talks/">here</a> are some pictures that my friends took of me while I was giving these talks.
