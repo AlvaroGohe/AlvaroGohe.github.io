@@ -2,9 +2,33 @@
 layout: page
 permalink: /code/
 title: Code
-nav: false
+nav: true
 nav_order: 4
 ---
+
+This is something that I have been working on recently:
+
+<div class="projects" style="margin: 2.5rem 0 5rem">
+  <a href="https://alvarogohe.github.io/periodic-trajectories/">
+    <div class="card hoverable">
+      <div class="row" style="margin: 0; align-items: center">
+        <div class="col-md-6" style="padding: 0">
+          <img src="{{ '/assets/img/code/ellipsoid.jpg' | relative_url }}" style="width: 100%; display: block" alt="A laser beam reflecting inside an ellipsoid made of mirrors">
+        </div>
+        <div class="col-md-6" style="padding: 0">
+          <div class="card-body">
+            <h2 class="card-title">Periodic trajectories in ellipses and ellipsoids</h2>
+            <p class="card-text">An interactive website about billiards on an elliptical table and lasers inside an ellipsoid made of mirrors, and what they have to do with torsion points of Jacobians of curves.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </a>
+</div>
+
+{: .mt-5}
+
+## Repositories
 
 I try to keep updated all the coding that I do in my GitHub.
 
@@ -17,7 +41,7 @@ I try to keep updated all the coding that I do in my GitHub.
 </div>
 {% endif %}
 
-These are some of my repositories:
+<p style="margin-top: 1rem">These are some of my repositories:</p>
 
 {% if site.data.repositories.github_repos %}
 
