@@ -18,14 +18,12 @@ I have been lucky to have the opportunity to attend conferences in so many amazi
 **2026**
 
 <ul>
-<li><a style="font-weight:bold" href="https://icerm.brown.edu/program/semester_program/sp-f26">Computations on K3 Surfaces and Related Varieties</a>, ICERM, Brown University, 9th of September - 11th of December 2026.
-</li>
 <li><a style="font-weight:bold" href="https://icerm.brown.edu/program/hot_topics_workshop/htw-26-aia">AI-assisted coding for Mathematical Exploration</a>, ICERM, Brown University, 11th - 13th of December 2026.</li>
 </ul>
 
 **2027**
 <ul>
-<li><a style="font-weight:bold" href="https://jovenesrsme27.unizar.es/">VIII Congreso de Jóvenes Investigadores de la RSME</a>, Universidad de Zaragoza, 18th - 22th of January 2027.</li>
+<li><a style="font-weight:bold" href="https://jovenesrsme27.unizar.es/">VIII Congreso de Jóvenes Investigadores de la RSME</a>, Universidad de Zaragoza, 18th - 22nd of January 2027.</li>
 </ul>
 
 **Past conferences:**
